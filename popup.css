@@ -1,0 +1,165 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #1d4ed8;
+  --accent-soft: #dbeafe;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 480px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.container {
+  padding: 16px;
+  display: grid;
+  gap: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.clock-card,
+.countries-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.clock {
+  position: relative;
+  width: 190px;
+  height: 190px;
+  margin: 4px auto 10px;
+  border-radius: 50%;
+  border: 6px solid var(--accent-soft);
+  background: radial-gradient(circle, #fff 0%, #eef2ff 80%);
+}
+
+.hand {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(0deg);
+  border-radius: 999px;
+}
+
+.hand.hour {
+  width: 6px;
+  height: 52px;
+  background: #1e3a8a;
+}
+
+.hand.minute {
+  width: 4px;
+  height: 70px;
+  background: #2563eb;
+}
+
+.hand.second {
+  width: 2px;
+  height: 78px;
+  background: #dc2626;
+}
+
+.center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #111827;
+}
+
+.tick {
+  position: absolute;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.tick-12 { top: 8px; left: 50%; transform: translateX(-50%); }
+.tick-3 { top: 50%; right: 12px; transform: translateY(-50%); }
+.tick-6 { bottom: 8px; left: 50%; transform: translateX(-50%); }
+.tick-9 { top: 50%; left: 12px; transform: translateY(-50%); }
+
+.digital-time {
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.countries-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.countries-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.countries-header a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.86rem;
+}
+
+.countries-time-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.countries-time-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #fafafa;
+}
+
+.country-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.country-name {
+  font-weight: 600;
+}
+
+.country-zone {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.country-time {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}

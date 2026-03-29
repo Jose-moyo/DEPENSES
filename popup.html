@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horloge Monde</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Horloge Monde</h1>
+
+      <section class="clock-card" aria-label="Horloge analogique">
+        <div class="clock" id="clock" role="img" aria-label="Horloge en temps réel">
+          <div class="center-dot"></div>
+          <div class="hand hour" id="hour-hand"></div>
+          <div class="hand minute" id="minute-hand"></div>
+          <div class="hand second" id="second-hand"></div>
+
+          <span class="tick tick-12">12</span>
+          <span class="tick tick-3">3</span>
+          <span class="tick tick-6">6</span>
+          <span class="tick tick-9">9</span>
+        </div>
+        <p class="digital-time" id="local-digital-time"></p>
+      </section>
+
+      <section class="countries-card" aria-label="Heures par pays">
+        <div class="countries-header">
+          <h2>Heure par pays</h2>
+          <a href="options.html" target="_blank" rel="noreferrer">Choisir les pays</a>
+        </div>
+        <ul id="countries-time-list" class="countries-time-list"></ul>
+      </section>
+    </main>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
