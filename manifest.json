@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Horloge Monde",
+  "description": "Affiche une horloge analogique en temps réel et les heures de plusieurs pays.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Horloge Monde",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "permissions": ["storage"]
+}
